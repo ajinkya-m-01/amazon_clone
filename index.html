@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes and More - Amazon.in</title>
+</head>
+
+<body>
+    <!-- ========== HEADER SECTION ========== -->
+    <header>
+        <!-- Main Navigation Bar -->
+        <div class="navbar">
+            <!-- Logo -->
+            <div class="nav-logo border">
+                <div class="logo"></div>
+            </div>
+
+            <!-- Delivery Address -->
+            <div class="nav-address border">
+                <p class="add-first">Delivering to Pune 411004</p>
+                <div class="add-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="add-second">Update location</p>
+                </div>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="nav-search">
+                <select class="search-select">
+                    <option>All</option>
+                    <option>Electronics</option>
+                    <option>Fashion</option>
+                    <option>Books</option>
+                    <option>Home & Kitchen</option>
+                    <option>Toys</option>
+                </select>
+                <input type="text" placeholder="Search Amazon.in" class="search-input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+
+            <!-- Language & Flag -->
+            <div class="nav-flag border">
+                <img src="https://upload.wikimedia.org/wikipedia/en/4/41/Flag_of_India.svg" alt="India Flag">
+                <span>EN</span>
+                <i class="fa-solid fa-caret-down"></i>
+            </div>
+
+            <!-- Sign In -->
+            <div class="nav-signin border">
+                <p class="nav-first">Hello, sign in</p>
+                <p class="nav-second">Account & Lists <i class="fa-solid fa-caret-down"></i></p>
+            </div>
+
+            <!-- Returns & Orders -->
+            <div class="nav-return border">
+                <p class="nav-first">Returns</p>
+                <p class="nav-second">& Orders</p>
+            </div>
+
+            <!-- Shopping Cart -->
+            <div class="nav-cart border">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-count">0</span>
+                <span class="cart-text">Cart</span>
+            </div>
+        </div>
+
+        <!-- Category Panel -->
+        <div class="panel">
+            <div class="panel-all border">
+                <i class="fa-solid fa-bars"></i>
+                All
+            </div>
+            <div class="panel-ops">
+                <p class="panel-ops-entry border">Fresh</p>
+                <p class="panel-ops-entry border">MX Player</p>
+                <p class="panel-ops-entry border">Sell</p>
+                <p class="panel-ops-entry border">Bestsellers</p>
+                <p class="panel-ops-entry border">Today's Deals</p>
+                <p class="panel-ops-entry border">Mobiles</p>
+                <p class="panel-ops-entry border">Electronics</p>
+                <p class="panel-ops-entry border">New Releases</p>
+                <p class="panel-ops-entry border">Customer Service</p>
+                <p class="panel-ops-entry border">Prime</p>
+                <p class="panel-ops-entry border">Fashion</p>
+                <p class="panel-ops-entry border">Home & Kitchen</p>
+                <p class="panel-ops-entry border">Amazon Pay</p>
+                <p class="panel-ops-entry border">Computers</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== HERO CAROUSEL ========== -->
+    <div class="hero-carousel">
+        <button class="carousel-btn prev" onclick="changeSlide(-1)">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button class="carousel-btn next" onclick="changeSlide(1)">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+        
+        <div class="carousel-slides">
+            <div class="carousel-slide active">
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/Events/img25/AugART25/Jup_H1_PC_8PM_1X._CB798090707_.jpg" alt="Diwali Sale">
+            </div>
+            <div class="carousel-slide">
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/2025/GW/Jupiterp2/ATF/Rec/PC/Apparel_07._CB798024335_.jpg" alt="Great Indian Festival">
+            </div>
+            <div class="carousel-slide">
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/Books/Jup25phase2HeroUnrec/PC_Hero_LifestyleSchool._CB797978776_.jpg" alt="Electronics">
+            </div>
+        </div>
+        
+        <div class="carousel-fade"></div>
+    </div>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <div class="main-content">
+        
+        <!-- First Row - 4 Cards -->
+        <div class="card-row">
+            <div class="card">
+                <h2>Up to 80% off | Electronics & Accessories</h2>
+                <div class="card-grid">
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/AmazonBusiness/img25/jupiter/phase2/gw/ASIN3_186_116_1609._SY116_CB798025314_.jpg" alt="Starting ₹199 | Headphones">
+                        <p>Starting ₹199 | Headphones</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/AmazonBusiness/img25/jupiter/phase2/gw/ASIN2_186_116_1609._SY116_CB798025314_.jpg" alt="Starting ₹99 | Mobile covers">
+                        <p>Starting ₹99 | Mobile covers</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/AmazonBusiness/img25/jupiter/phase2/gw/ASIN4_186_116_1609._SY116_CB798025314_.jpg" alt="Starting ₹149 | Mice">
+                        <p>Starting ₹149 | Mice</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/AmazonBusiness/img25/jupiter/phase2/gw/Ablogo_186_116_1609._SY116_CB798024725_.jpg" alt="Starting ₹249 | Keyboards">
+                        <p>Starting ₹249 | Keyboards</p>
+                    </div>
+                </div>
+                <a href="#" class="card-link">See all offers</a>
+            </div>
+
+            <div class="card">
+                <h2>Up to 80% off | Home, kitchen & more</h2>
+                <div class="card-grid">
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_furnishings_2._SY116_CB555624324_.jpg" alt="Kitchen essentials">
+                        <p>Kitchen essentials</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_decor_1._SY116_CB555624324_.jpg" alt="Home decor">
+                        <p>Home decor</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_storage_1._SY116_CB555624324_.jpg" alt="Home improvement">
+                        <p>Home improvement</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_lighting_2._SY116_CB555624324_.jpg" alt="Smart home">
+                        <p>Smart home</p>
+                    </div>
+                </div>
+                <a href="#" class="card-link">See all offers</a>
+            </div>
+
+            <div class="card">
+                <h2>Starting ₹99 | Deals on RC cars & more</h2>
+                <div class="card-grid">
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/Toys/Jupiter25Phase2/Die-cast-cars_1x._SY116_CB799918179_.jpg" alt="Starting ₹199 | Motor vehicle playsets">
+                        <p>Starting ₹199 | Motor vehicle playsets</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/Toys/Jupiter25Phase2/Airplanes_1x._SY116_CB799918179_.jpg" alt="Starting ₹199 | Toy airplanes">
+                        <p>Starting ₹199 | Toy airplanes</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/Toys/Jupiter25Phase2/RC-vehicles_1x._SY116_CB799918179_.jpg" alt="Starting ₹399 | RC cars">
+                        <p>Starting ₹399 | RC cars</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/Toys/Jupiter25Phase2/Buses_1x._SY116_CB799918179_.jpg" alt="Starting ₹199 | Toy buses">
+                        <p>Starting ₹199 | Toy buses</p>
+                    </div>
+                </div>
+                <a href="#" class="card-link">See all deals</a>
+            </div>
+
+            <div class="card card-signin">
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img19/AMS/Houseads/Laptops-Sept2019._CB436595915_.jpg" alt="Sign in">
+                <h2>Sign in for your best experience</h2>
+                <button class="signin-btn">Sign in securely</button>
+            </div>
+        </div>
+
+    <!-- Horizontal Scrolling Section -->
+<div class="scroll-section">
+  <h2>Up to 75% off | Collections from Small Businesses <a href="#">See all offers</a></h2>
+  <div class="scroll-container">
+    <button class="scroll-btn left"><i class="fa-solid fa-chevron-left"></i></button>
+    <div class="scroll-items">
+      <div class="scroll-item">
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/12407722031/Jupiter25SMB/PC_QC_372x232_Life-Style-1-1x._SY116_CB800907298_.jpg" alt="Home decor">
+        <p>Home decor</p>
+      </div>
+      <div class="scroll-item">
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/12407722031/Jupiter25SMB/PC_QC_372x232_Life-Style-2-1x._SY116_CB800907298_.jpg" alt="Kitchen essentials">
+        <p>Kitchen essentials</p>
+      </div>
+      <div class="scroll-item">
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/12407722031/Jupiter25SMB/PC_QC_372x232_Life-Style-3-1x._SY116_CB800907298_.jpg" alt="Beauty products">
+        <p>Beauty products</p>
+      </div>
+      <div class="scroll-item">
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/12407722031/Jupiter25SMB/PC_QC_372x232_Life-Style-4-1x._SY116_CB800907298_.jpg" alt="Furniture">
+        <p>Furniture</p>
+      </div>
+    </div>
+    <button class="scroll-btn right"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+</div>
+
+
+        <!-- Second Row - 4 Cards -->
+        <div class="card-row">
+            <div class="card">
+                <h2>Starting ₹299 | Festive deals | Amazon brands & more</h2>
+                <div class="card-grid">
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Bedsheets_1x._SY116_CB542929059_.jpg" alt="Min. 60% off | Home furnishing">
+                        <p>Min. 60% off | Home furnishing</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/MA2024/Jupiter24/Phase3/PC_QC/PC_QC_Kitchen_2._SY116_CB543014670_.jpg" alt="Min. 50% off | Cookware sets">
+                        <p>Min. 50% off | Cookware sets</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/MA2024/Jupiter24/Phase3/PC_QC/PC_QC_Baby_2._SY116_CB543014671_.jpg" alt="Min. 40% off | Daily needs">
+                        <p>Min. 40% off | Daily needs</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/MA2024/Jupiter24/Phase3/PC_QC/PC_QC_Fashion_4._SY116_CB543014669_.jpg" alt="Min. 60% off | Top-rated styles">
+                        <p>Min. 60% off | Top-rated styles</p>
+                    </div>
+                </div>
+                <a href="#" class="card-link">See all offers</a>
+            </div>
+
+            <div class="card">
+                <h2>Up to 70% off | Deals on outdoor toys</h2>
+                <div class="card-grid">
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/MA2024/Jupiter24/Phase3/PC_QC/PC_QC_Toys_5._SY116_CB543014673_.jpg" alt="Starting ₹799 | Scooters">
+                        <p>Starting ₹799 | Scooters</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/MA2024/Jupiter24/Phase3/PC_QC/PC_QC_Toys_6._SY116_CB543014673_.jpg" alt="Starting ₹1,599 | Slides">
+                        <p>Starting ₹1,599 | Slides</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/MA2024/Jupiter24/Phase3/PC_QC/PC_QC_Toys_7._SY116_CB543014673_.jpg" alt="Starting ₹599 | Play tents">
+                        <p>Starting ₹599 | Play tents</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/MA2024/Jupiter24/Phase3/PC_QC/PC_QC_Toys_8._SY116_CB543014673_.jpg" alt="Starting ₹3,999 | Electric ride-ons">
+                        <p>Starting ₹3,999 | Electric ride-ons</p>
+                    </div>
+                </div>
+                <a href="#" class="card-link">See all deals</a>
+            </div>
+
+            <div class="card">
+                <h2>Get wholesale pricing + 10% Welcome cashback</h2>
+                <div class="card-grid">
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Appliances_1x._SY116_CB542928992_.jpg" alt="Home appliances">
+                        <p>Home appliances</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Electronics_1x._SY116_CB542928992_.jpg" alt="Electronics">
+                        <p>Electronics</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Home_1x._SY116_CB542928992_.jpg" alt="Furniture & decors">
+                        <p>Furniture & decors</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Business_1x._SY116_CB542928992_.jpg" alt="For Business purchases">
+                        <p>For Business purchases</p>
+                    </div>
+                </div>
+                <a href="#" class="card-link">See all offers</a>
+            </div>
+
+            <div class="card card-single">
+                <h2>Starting at ₹499 | Exclusive electronics offers</h2>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/Wireless/Jupiter/Launches/T3/DesktopGateway_CategoryCard2x_758X608_T3._SY608_CB639883570_.jpg" alt="Smart Watch">
+                <a href="#" class="card-link">See more</a>
+            </div>
+        </div>
+
+        <!-- Carousel Banner Section -->
+        <div class="banner-carousel">
+            <div class="banner-slides">
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/Luggage/Oct/PC_1500x300._CB542363279_.jpg" alt="Banner 1" class="active">
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img22/Wireless/devjyoti/GW/Uber/Nov/D103625178_DesktopTallHero_3000x1200._CB542180708_.jpg" alt="Banner 2">
+            </div>
+        </div>
+
+        <!-- Third Row - 4 Cards -->
+        <div class="card-row">
+            <div class="card">
+                <h2>Up to 75% off | Collections from Small businesses</h2>
+                <div class="card-grid">
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Home_decor_1x._SY116_CB542929059_.jpg" alt="Home decor">
+                        <p>Home decor</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Kitchen_essentials_1x._SY116_CB542929059_.jpg" alt="Kitchen essentials">
+                        <p>Kitchen essentials</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Beauty_1x._SY116_CB542929059_.jpg" alt="Beauty products">
+                        <p>Beauty products</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Furniture_1x._SY116_CB542929059_.jpg" alt="Furniture">
+                        <p>Furniture</p>
+                    </div>
+                </div>
+                <a href="#" class="card-link">See all offers</a>
+            </div>
+
+            <div class="card">
+                <h2>Up to 70% off | Top rated finds from stores near you</h2>
+                <div class="card-grid">
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Electronics_nearby_1x._SY116_CB542929005_.jpg" alt="Electronics">
+                        <p>Electronics</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Speciality_1x._SY116_CB542929005_.jpg" alt="Speciality lights">
+                        <p>Speciality lights</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Kitchen_nearby_1x._SY116_CB542929005_.jpg" alt="Kitchen essentials">
+                        <p>Kitchen essentials</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Festive_decor_1x._SY116_CB542929005_.jpg" alt="Festive decor">
+                        <p>Festive decor</p>
+                    </div>
+                </div>
+                <a href="#" class="card-link">See all offers</a>
+            </div>
+
+            <div class="card">
+                <h2>Up to 80% off | Authentic artisanal festive treasures</h2>
+                <div class="card-grid">
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Kitchen_treasures_1x._SY116_CB542928992_.jpg" alt="Kitchen essentials & more">
+                        <p>Kitchen essentials & more</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/MA2024/Jupiter24/Phase3/PC_QC/PC_QC_Fashion_1._SY116_CB543014669_.jpg" alt="Women's wear">
+                        <p>Women's wear</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Soft_toys_1x._SY116_CB542928992_.jpg" alt="Soft toys">
+                        <p>Soft toys</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Furniture_treasures_1x._SY116_CB542928992_.jpg" alt="Furniture">
+                        <p>Furniture</p>
+                    </div>
+                </div>
+                <a href="#" class="card-link">See all offers</a>
+            </div>
+
+            <div class="card">
+                <h2>Up to 70% Off | Women-led festive picks</h2>
+                <div class="card-grid">
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Kitchen_women_led_1x._SY116_CB542929068_.jpg" alt="Kitchen storages & more">
+                        <p>Kitchen storages & more</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Decorative_1x._SY116_CB542929068_.jpg" alt="Decorative diyas">
+                        <p>Decorative diyas</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/PB/Jupiter/Phase3/PC_QC_Festive_women_led_1x._SY116_CB542929068_.jpg" alt="Festive decor">
+                        <p>Festive decor</p>
+                    </div>
+                    <div class="card-item">
+                        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/MA2024/Jupiter24/Phase3/PC_QC/PC_QC_Fashion_3._SY116_CB543014669_.jpg" alt="Ethnic wear">
+                        <p>Ethnic wear</p>
+                    </div>
+                </div>
+                <a href="#" class="card-link">See all deals</a>
+            </div>
+        </div>
+
+        <!-- Top Deals Section -->
+        <div class="deals-section">
+            <h2>Top deals with exchange | Up to ₹74,000 off</h2>
+            <div class="deals-scroll">
+                <img src="https://m.media-amazon.com/images/I/31JaiPXqfXL._AC_SY200_.jpg" alt="iPhone">
+                <img src="https://m.media-amazon.com/images/I/71xb2xkN5qL._AC_SY200_.jpg" alt="Samsung">
+                <img src="https://m.media-amazon.com/images/I/715RqSH5cnL._AC_SY200_.jpg" alt="iQOO">
+                <img src="https://m.media-amazon.com/images/I/61-c1YhdKGL._AC_SY200_.jpg" alt="OnePlus">
+                <img src="https://m.media-amazon.com/images/I/71NBQ0YOIJL._AC_SY200_.jpg" alt="Xiaomi">
+                <img src="https://m.media-amazon.com/images/I/71yRJM2r-mL._AC_SY200_.jpg" alt="Realme">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ========== FOOTER SECTION ========== -->
+    <footer>
+        <!-- Back to Top Button -->
+        <div class="foot-panel1">
+            Back to top
+        </div>
+
+        <!-- Footer Links -->
+        <div class="foot-panel2">
+            <ul>
+                <p>Get to Know Us</p>
+                <a>About Amazon</a>
+                <a>Careers</a>
+                <a>Press Releases</a>
+                <a>Amazon Science</a>
+            </ul>
+            <ul>
+                <p>Connect with Us</p>
+                <a>Facebook</a>
+                <a>Twitter</a>
+                <a>Instagram</a>
+            </ul>
+            <ul>
+                <p>Make Money with Us</p>
+                <a>Sell on Amazon</a>
+                <a>Sell under Amazon Accelerator</a>
+                <a>Protect and Build Your Brand</a>
+                <a>Amazon Global Selling</a>
+                <a>Supply to Amazon</a>
+                <a>Become an Affiliate</a>
+                <a>Fulfilment by Amazon</a>
+            </ul>
+            </div>
